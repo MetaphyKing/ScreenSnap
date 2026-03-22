@@ -370,12 +370,12 @@ def main():
         else:
             filepath = snap.capture(args.filename)
         
-        # Success message
-        print(f"✅ Screenshot saved to: {filepath.absolute()}")
+        # Success message (using ASCII characters for Windows console compatibility)
+        print(f"[OK] Screenshot saved to: {filepath.absolute()}")
         return 0
     
     except Exception as e:
-        print(f"❌ Error: {e}", file=sys.stderr)
+        print(f"[ERROR] {e}", file=sys.stderr)
         return 1
 
 
